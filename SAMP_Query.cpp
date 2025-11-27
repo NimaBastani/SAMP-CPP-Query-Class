@@ -154,7 +154,7 @@ void SAMP_Query::GetSAMPServerInfo(
     auto readString = [&](std::string& out, const char* fieldName) -> bool {
         if ((size_t)recvLen < offset + 4) {
             //printf("SAMPQuery_API: %s: Not enough bytes (need 4 for length, offset=%zu, recvLen=%zd)", 
-                 fieldName, offset, recvLen);
+                 //fieldName, offset, recvLen);
             return false;
         }
         
@@ -170,7 +170,7 @@ void SAMP_Query::GetSAMPServerInfo(
         
         if ((size_t)recvLen < offset + len) {
             //printf("SAMPQuery_API: %s: Not enough bytes for string (offset=%zu, len=%u, recvLen=%zd)", 
-                 fieldName, offset, len, recvLen);
+                 //fieldName, offset, len, recvLen);
             return false;
         }
         
